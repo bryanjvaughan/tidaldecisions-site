@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Booking | Tidal Decisions, Eastham MA</title>
+  <meta name="description" content="Book a week at Tidal Decisions: call 410-693-0108, email tidaldecisions@gmail.com, or send an inquiry. 2 Memory Lane, Eastham, MA 02642.">
+  <meta name="theme-color" content="#0b213d">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="live.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 20 20"><path d="M3 10h13M11 4.5 16.5 10 11 15.5"/></symbol>
+  <symbol id="prev" viewBox="0 0 20 20"><path d="M17 10H4M9 4.5 3.5 10 9 15.5"/></symbol>
+  <symbol id="pin" viewBox="0 0 20 20"><path d="M10 18s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10Z"/><circle cx="10" cy="8" r="2.2"/></symbol>
+  <symbol id="mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22.5"/><path d="M8 20c2.7-2.4 5.3-2.4 8 0s5.3 2.4 8 0 5.3-2.4 8 0 5.3 2.4 8 0M7 26.5c2.8-2.4 5.6-2.4 8.5 0s5.6 2.4 8.5 0 5.6-2.4 8.5 0 5.6 2.4 8.5 0M10 33c2.3-2 4.7-2 7 0s4.7 2 7 0 4.7-2 7 0 4.7 2 7 0"/></symbol>
+</svg>
+
+<a class="sr-only" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="site-header__row">
+    <a class="brand" href="index.html" aria-label="Tidal Decisions, home">
+      <img class="brand__mark brand__mark--light" src="img/logo-mark-white.png" alt="" width="709" height="273"><img class="brand__mark brand__mark--dark" src="img/logo-mark.png" alt="" width="709" height="273">
+      <span>Tidal<br>Decisions</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="main-house.html">Main House</a>
+      <a href="cottage.html">Cottage</a>
+      <a href="availability.html">Rates</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="tides.html">The Tides</a>
+      <a href="things-to-do.html">Things to Do</a>
+      <a href="faq.html">Pets &amp; FAQ</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a class="btn btn--map" href="https://maps.google.com/?q=2+Memory+Lane,+Eastham,+MA+02642" target="_blank" rel="noopener" aria-label="Open our location in Google Maps"><svg class="i" aria-hidden="true"><use href="#pin"/></svg><span>Map</span></a>
+    <a class="btn btn--primary" href="contact.html">Book a week <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero hero--page" data-dark>
+    <div class="hero__media">
+      <img src="img/beach-sunset.webp" alt="Sunset over Cape Cod Bay from above our beach, with boats at anchor" width="2048" height="1536" fetchpriority="high" style="object-position:50% 45%">
+    </div>
+    <div class="wrap hero__content">
+      <h1>Contact &amp; Booking</h1>
+      <p class="hero__lede">We book direct. Call Bryan or Raegan, or send the week you want and we'll get right back to you.</p>
+    </div>
+  </section>
+
+  <section class="section book" id="book" data-dark>
+    <div class="wrap book__grid">
+      <div>
+        <h2>Send an inquiry</h2>
+        <p class="book__lede">Send the dates and which home you'd like. We'll confirm availability and get back to you right away.</p>
+        <dl class="book__direct">
+          <div><dt>Bryan</dt><dd><a href="tel:+14106930108">410-693-0108</a></dd></div>
+          <div><dt>Raegan</dt><dd><a href="tel:+14106931631">410-693-1631</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:tidaldecisions@gmail.com">tidaldecisions@gmail.com</a></dd></div>
+        </dl>
+      </div>
+
+      <form class="form" data-inquiry novalidate name="inquiry" method="POST" data-netlify="true" netlify-honeypot="company">
+        <input type="hidden" name="form-name" value="inquiry">
+        <p hidden><label>Leave this empty <input name="company"></label></p>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name"></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="email-err"><span class="err" id="email-err" aria-live="polite"></span></div>
+        <div class="field"><label for="f-house">Which home?</label>
+          <select id="f-house" name="house">
+            <option>Main House (sleeps 9)</option>
+            <option>The Cozy Cottage (sleeps 6)</option>
+            <option>Both homes</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-party">People in your party</label><input id="f-party" name="party" inputmode="numeric" placeholder="e.g. 6"></div>
+        <div class="field field--full"><label for="f-dates">Preferred week</label><input id="f-dates" name="dates" placeholder="e.g. Aug 16 – 23, or any week in June"></div>
+        <div class="field field--full"><label for="f-msg">Anything else?</label><textarea id="f-msg" name="message" placeholder="Dogs, kids' ages, questions about the house…"></textarea></div>
+        <div class="form__foot">
+          <button class="btn btn--primary btn--lg" type="submit">Send inquiry <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <p>Goes straight to Bryan and Raegan. We usually reply within a day.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="section" id="find-us">
+    <div class="wrap">
+      <div class="find-head">
+        <h2>Finding the houses</h2>
+        <dl class="facts facts--stack">
+          <div><dt>Address</dt><dd>2 Memory Lane<br>Eastham, MA 02642</dd></div>
+        </dl>
+        <a class="btn btn--line" href="https://www.google.com/maps/dir/?api=1&amp;destination=2+Memory+Lane,+Eastham,+MA+02642" target="_blank" rel="noopener">Get directions <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+      <div class="wrap"><div class="lot" style="margin-top:clamp(36px,4vw,56px)">
+        <figure class="lot__fig" style="margin:0"><a class="lot__zoom" href="img/aerial-lot.webp" target="_blank" rel="noopener"><img src="img/aerial-lot.webp" alt="Aerial map of the lot showing the Main House and the Cottage near the bay shore" loading="lazy" width="1600" height="1471"></a><figcaption class="lot__hint">Tap the map to see it full size.</figcaption></figure>
+        <div>
+          <h3>Where everything is on the lot</h3>
+          <p>Both homes sit on 2 Memory Lane, set well apart among the pines. The path to the private beach starts a short walk from either front door. Bigger group? Ask about booking both homes for the same week.</p>
+          <a class="btn btn--line" style="margin-top:28px" href="https://maps.google.com/?q=2+Memory+Lane,+Eastham,+MA+02642" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#pin"/></svg> Open in Google Maps</a>
+        </div>
+      </div></div>
+  </section>
+
+</main>
+
+<footer class="footer" data-dark>
+  <div class="footer__media"><img src="img/path-sunset.webp" alt="" loading="lazy"></div>
+  <div class="wrap">
+    <dl class="footer__card">
+      <div class="footer__logo"><img src="img/logo-white.png" alt="Tidal Decisions, Eastham Massachusetts" width="871" height="485" loading="lazy"></div>
+      <div>
+        <dt>Address</dt>
+        <dd>2 Memory Lane<br>Eastham, MA 02642</dd>
+        <a class="btn btn--ghost" href="https://maps.google.com/?q=2+Memory+Lane,+Eastham,+MA+02642" target="_blank" rel="noopener">Show on map <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div>
+        <dt>Contact</dt>
+        <dd><a href="tel:+14106930108">410-693-0108</a> (Bryan)<br><a href="tel:+14106931631">410-693-1631</a> (Raegan)<br><a href="mailto:tidaldecisions@gmail.com">tidaldecisions@gmail.com</a></dd>
+      </div>
+      <a class="btn btn--primary btn--lg" href="contact.html">Book a week <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </dl>
+    <div class="footer__bar">
+      <span>© <span id="year">2026</span> Tidal Decisions. All rights reserved.</span>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="main-house.html">Main House</a>
+        <a href="cottage.html">Cottage</a>
+        <a href="availability.html">Rates</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="things-to-do.html">Things to Do</a>
+        <a href="faq.html">Pets &amp; FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+<script src="live.js"></script>
+</body>
+</html>

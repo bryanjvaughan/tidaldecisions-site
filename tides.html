@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Tides | Tidal Decisions, Eastham MA</title>
+  <meta name="description" content="How the Cape Cod Bay tides work at Tidal Decisions: nine-to-twelve-foot tides, a mile of walkable flats at low tide, calm swimming at high tide.">
+  <meta name="theme-color" content="#0b213d">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="live.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 20 20"><path d="M3 10h13M11 4.5 16.5 10 11 15.5"/></symbol>
+  <symbol id="prev" viewBox="0 0 20 20"><path d="M17 10H4M9 4.5 3.5 10 9 15.5"/></symbol>
+  <symbol id="pin" viewBox="0 0 20 20"><path d="M10 18s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10Z"/><circle cx="10" cy="8" r="2.2"/></symbol>
+  <symbol id="mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22.5"/><path d="M8 20c2.7-2.4 5.3-2.4 8 0s5.3 2.4 8 0 5.3-2.4 8 0 5.3 2.4 8 0M7 26.5c2.8-2.4 5.6-2.4 8.5 0s5.6 2.4 8.5 0 5.6-2.4 8.5 0 5.6 2.4 8.5 0M10 33c2.3-2 4.7-2 7 0s4.7 2 7 0 4.7-2 7 0 4.7 2 7 0"/></symbol>
+</svg>
+
+<a class="sr-only" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="site-header__row">
+    <a class="brand" href="index.html" aria-label="Tidal Decisions, home">
+      <img class="brand__mark brand__mark--light" src="img/logo-mark-white.png" alt="" width="709" height="273"><img class="brand__mark brand__mark--dark" src="img/logo-mark.png" alt="" width="709" height="273">
+      <span>Tidal<br>Decisions</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="main-house.html">Main House</a>
+      <a href="cottage.html">Cottage</a>
+      <a href="availability.html">Rates</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="tides.html" aria-current="page">The Tides</a>
+      <a href="things-to-do.html">Things to Do</a>
+      <a href="faq.html">Pets &amp; FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn btn--map" href="https://maps.google.com/?q=2+Memory+Lane,+Eastham,+MA+02642" target="_blank" rel="noopener" aria-label="Open our location in Google Maps"><svg class="i" aria-hidden="true"><use href="#pin"/></svg><span>Map</span></a>
+    <a class="btn btn--primary" href="contact.html">Book a week <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="tide" id="tides" data-dark aria-labelledby="tide-h">
+    <div class="tide__stage">
+      <div class="tide__copy">
+        <h1 id="tide-h" class="tide__h">At low tide, the bay walks out nearly a mile</h1>
+        <p>Cape Cod Bay tides swing roughly nine to twelve feet. When the water pulls back it leaves warm, walkable flats full of sandbars, tide pools and hermit crabs. At high tide it's calm swimming without the ocean-side surf. Best flats walking is the two hours around low tide; the water comes back fast, so keep an eye on it.</p>
+        <a class="btn btn--ghost" href="#today">Today's tides <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+
+      <figure class="tide__photo" style="--w:19vw; left:6vw; --ar:3/4" data-start="0" data-speed="1" data-rot="-5">
+        <img src="img/flats-kid.webp" alt="" loading="lazy" width="1600" height="2133">
+      </figure>
+      <figure class="tide__photo" style="--w:24vw; right:9vw; --ar:4/3" data-start="0.12" data-speed="1.15" data-rot="4">
+        <img src="img/flats-run.webp" alt="" loading="lazy" width="1800" height="1735">
+      </figure>
+      <figure class="tide__photo" style="--w:17vw; left:30vw; --ar:4/5" data-start="0.36" data-speed="1.05" data-rot="3">
+        <img src="img/bay-floating.webp" alt="" loading="lazy" width="2000" height="1500">
+      </figure>
+      <figure class="tide__photo" style="--w:21vw; right:22vw; --ar:4/3" data-start="0.52" data-speed="1.2" data-rot="-3">
+        <img src="img/aerial-cape.webp" alt="" loading="lazy" width="1024" height="768">
+      </figure>
+
+      <div class="tide__gauge" aria-hidden="true"><span>High</span><i></i><span>Low</span></div>
+      <div class="tide__flat" aria-hidden="true">
+        <svg viewBox="0 0 1440 36" preserveAspectRatio="none"><path d="M0 36V20c120-14 240-14 360 0s240 14 360 0 240-14 360 0 240 14 360 0V36Z"/></svg>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Live tide table (NOAA predictions) -->
+  <section class="section" id="today">
+    <div class="wrap">
+      <div class="tidebox__head">
+        <div><h2>Tides for <span id="td-title">today</span></h2><p class="intro__lede" style="margin-top:10px">High and low tides for Wellfleet Harbor, the closest NOAA tide station to our beach.</p></div>
+        <div class="daynav"><button type="button" id="td-prev" aria-label="Previous day">‹ Prev</button><input type="date" id="td-date" aria-label="Pick a date"><button type="button" id="td-next" aria-label="Next day">Next ›</button><button type="button" id="td-today">Today</button></div>
+      </div>
+      <div class="tidebox" id="tidebox">
+        <div class="tchart"><svg id="td-svg" role="img" aria-label="Tide height through the day"></svg></div>
+        <div class="tlist" id="td-list"></div>
+      </div>
+      <div class="tweek"><table id="td-week"></table></div>
+      <p class="tsrc" id="td-src"></p>
+    </div>
+  </section>
+
+  <section class="section" id="tide-guide">
+    <div class="wrap guide">
+      <div class="guide__head">
+        <h2>Reading the tide</h2>
+        <p>The bay changes completely twice a day. A little planning gets you the best of both tides.</p>
+        <a class="btn btn--primary" href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=8446613" target="_blank" rel="noopener">Tide chart (NOAA) <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="guide__list">
+        <article class="guide__item">
+          <h3>How big the tide is</h3>
+          <p>Cape Cod Bay tides swing roughly nine to twelve feet between high and low water. At low tide the water pulls back close to a mile from the beach.</p>
+        </article>
+        <article class="guide__item">
+          <h3>When to walk the flats</h3>
+          <p>The best flats walking is the two hours around low tide. Sandbars, tide pools, hermit crabs and shells; kids can spend hours out there.</p>
+        </article>
+        <article class="guide__item">
+          <h3>When to swim</h3>
+          <p>Around high tide the water comes right up to the beach: calm, shallow and warmer than the ocean side, with no surf.</p>
+        </article>
+        <article class="guide__item">
+          <h3>Watch the water coming back</h3>
+          <p>The tide comes in fast across the flats and can cut off sandbars. Keep an eye on the time and head back in before the tide turns.</p>
+        </article>
+        <article class="guide__item">
+          <h3>Sunsets</h3>
+          <p>The bay faces west, so clear evenings end with the sun going down over the water, right at the end of the path.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Book CTA -->
+  <section class="section section--frost cta-band">
+    <div class="wrap cta-band__row">
+      <div><h2>Ready to pick a week?</h2><p>See what's open for 2027, then send us the week you want. We answer every inquiry ourselves, usually the same day.</p></div>
+      <div class="cta-band__btns">
+        <a class="btn btn--primary btn--lg" href="contact.html">Send an inquiry <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="btn btn--line btn--lg" href="availability.html">See open weeks <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main></main>
+
+<footer class="footer" data-dark>
+  <div class="footer__media"><img src="img/path-sunset.webp" alt="" loading="lazy"></div>
+  <div class="wrap">
+    <dl class="footer__card">
+      <div class="footer__logo"><img src="img/logo-white.png" alt="Tidal Decisions, Eastham Massachusetts" width="871" height="485" loading="lazy"></div>
+      <div>
+        <dt>Address</dt>
+        <dd>2 Memory Lane<br>Eastham, MA 02642</dd>
+        <a class="btn btn--ghost" href="https://maps.google.com/?q=2+Memory+Lane,+Eastham,+MA+02642" target="_blank" rel="noopener">Show on map <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div>
+        <dt>Contact</dt>
+        <dd><a href="tel:+14106930108">410-693-0108</a> (Bryan)<br><a href="tel:+14106931631">410-693-1631</a> (Raegan)<br><a href="mailto:tidaldecisions@gmail.com">tidaldecisions@gmail.com</a></dd>
+      </div>
+      <a class="btn btn--primary btn--lg" href="contact.html">Book a week <svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </dl>
+    <div class="footer__bar">
+      <span>© <span id="year">2026</span> Tidal Decisions. All rights reserved.</span>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="main-house.html">Main House</a>
+        <a href="cottage.html">Cottage</a>
+        <a href="availability.html">Rates</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="things-to-do.html">Things to Do</a>
+        <a href="faq.html">Pets &amp; FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+<script src="live.js"></script>
+</body>
+</html>
