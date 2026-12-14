@@ -6,7 +6,9 @@ Usage: python3 build_availability.py <spreadsheet.xlsx> <availability.json> [--s
 Rules:
 - Sheet1 = Main House (rate in column I), Sheet2 = Cottage (rate in column G).
 - A row with a month name in column A (May, June, ...) sets the month.
-- A row like "2nd-9th" in column A is a week starting on that day of the current month.
+- A row like "2nd-9th" in column A is a stay from that day to the end day. Any length works
+  (split weeks like "3rd-6th", Sat-Sat like "1st-8th"). An end day lower than the start day
+  rolls into the next month ("29th-5th").
 - Anything in column B (guest name) = booked.
 Only guest-free fields are written (dates, rate, booked/open) -- no names or contact info.
 Exits 0 and prints CHANGED or UNCHANGED (the "updated" date is ignored when comparing).
@@ -40,18 +42,29 @@ def weeks(ws, key, season):
         if a in MONTHS:
             month = MONTHS[a]
             continue
-        m = re.match(r"(\d{1,2})\s*(st|nd|rd|th)?\s*-", a)
+        m = re.match(r"\D*?(\d{1,2})\s*(?:st|nd|rd|th)?\s*[-\u2013\u2014to ]+\D*?(\d{1,2})", a)
         if not m or month is None:
             continue
-        start = dt.date(season, month, int(m.group(1)))
+        sd, ed = int(m.group(1)), int(m.group(2))
+        start = dt.date(season, month, sd)
+        if ed > sd:
+            end = dt.date(season, month, ed)
+        else:
+            nm, ny = (month % 12) + 1, season + (month == 12)
+            end = dt.date(ny, nm, ed)
+        if not 1 <= (end - start).days <= 14:
+            sys.exit(f"ERROR: {ws.title} row '{row[0]}' gives a {(end - start).days}-night stay. Not writing.")
         name = row[1]
         booked = name is not None and str(name).strip() != ""
         out.append({
             "start": start.isoformat(),
-            "end": (start + dt.timedelta(days=7)).isoformat(),
+            "end": end.isoformat(),
             "rate": rate_of(row[RATE_COL[key]]),
             "status": "booked" if booked else "open",
         })
+    for a, b in zip(out, out[1:]):
+        if b["start"] < a["end"]:
+            sys.exit(f"ERROR: {ws.title}: {a['start']}-{a['end']} overlaps {b['start']}-{b['end']}. Not writing.")
     return out
 
 
